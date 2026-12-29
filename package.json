@@ -29,7 +29,7 @@
     "react-card-flip": "^1.2.3",
     "react-dom": "^19.3",
     "sst": "^4.17.2",
-    "ua-parser-js": "^2.0.10"
+    "ua-parser-js": "^2.0.11"
   },
   "devDependencies": {
     "@types/aws-lambda": "^8.10.164",
